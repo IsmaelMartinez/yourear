@@ -5,6 +5,11 @@ updates:
     schedule:
       interval: "weekly"
       day: "monday"
+    # Wait a week after a release before proposing it, so a compromised
+    # version has time to be caught and yanked before it can be auto-merged.
+    # Security updates are not delayed by this.
+    cooldown:
+      default-days: 7
     open-pull-requests-limit: 10
     labels:
       - "dependencies"
@@ -26,6 +31,11 @@ updates:
     schedule:
       interval: "weekly"
       day: "monday"
+    # Wait a week after a release before proposing it, so a compromised
+    # version has time to be caught and yanked before it can be auto-merged.
+    # Security updates are not delayed by this.
+    cooldown:
+      default-days: 7
     open-pull-requests-limit: 10
     labels:
       - "dependencies"
